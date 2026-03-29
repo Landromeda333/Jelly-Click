@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ec96b4106192ee439c82a7ff12f2456, type: 3}
+  m_Name: StrawBerryJelly
+  m_EditorClassIdentifier: 
+  portrait: {fileID: 21300000, guid: 932ce8ce7b8fd8e4d9fb9bce6a7e0b7d, type: 3}
+  jellyPrefab: {fileID: 2450148575385061954, guid: 27cfe1bd31ce43f4998274d34f224370, type: 3}
+  jellyNumber: 2
+  characterName: Fresa
+  priceForUnlock: 225
+  priceToBuy: 115
+  life: 110
+  speed: 5
+  attack: 15
+  defense: 5
+  skill: 0
+  helmet: {fileID: 0}
+  armor: {fileID: 0}
+  weapon: {fileID: 0}
+  coins: 0
+  jellysPoints: 0

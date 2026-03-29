@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7d7d16ae149bfb41b0de033eb2e96bc, type: 3}
+  m_Name: Spear1
+  m_EditorClassIdentifier: 
+  category: armor
+  portrait: {fileID: 21300000, guid: d9e76854390974b5aa6d9ba973659387, type: 3}
+  itemName: Horca
+  priceToBuy: 120
+  life: 3
+  speed: 0
+  atack: 0
+  defense: 5
+  skill: -3
+  mintSprite: {fileID: 21300014, guid: 2b878268bb5e02e41b61f5e6f9e717d1, type: 3}
+  mintLeaves: 1
+  liquoriceSprite: {fileID: 21300004, guid: f7f130d2f575f0243a5f926d6c0cdd48, type: 3}
+  liquorice: 0
+  sweetCoalSprite: {fileID: 21300006, guid: 2b878268bb5e02e41b61f5e6f9e717d1, type: 3}
+  sweetCoal: 0
+  steelSprite: {fileID: 21300000, guid: f7f130d2f575f0243a5f926d6c0cdd48, type: 3}
+  steel: 1
+  woodSprite: {fileID: 21300002, guid: 2b878268bb5e02e41b61f5e6f9e717d1, type: 3}
+  wood: 2
+  leavesSprite: {fileID: 21300008, guid: 37a351663d744ea4593d912e93f9c43f, type: 3}
+  leaves: 0

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7d7d16ae149bfb41b0de033eb2e96bc, type: 3}
+  m_Name: Sword4
+  m_EditorClassIdentifier: 
+  category: armor
+  portrait: {fileID: 21300000, guid: 920510d3994f1469f8f88fd76b9f7277, type: 3}
+  itemName: "Espada demon\xEDaca"
+  priceToBuy: 380
+  life: 3
+  speed: 0
+  atack: 2
+  defense: 4
+  skill: 0
+  mintSprite: {fileID: 21300014, guid: 2b878268bb5e02e41b61f5e6f9e717d1, type: 3}
+  mintLeaves: 0
+  liquoriceSprite: {fileID: 21300004, guid: f7f130d2f575f0243a5f926d6c0cdd48, type: 3}
+  liquorice: 3
+  sweetCoalSprite: {fileID: 21300006, guid: 2b878268bb5e02e41b61f5e6f9e717d1, type: 3}
+  sweetCoal: 4
+  steelSprite: {fileID: 21300000, guid: f7f130d2f575f0243a5f926d6c0cdd48, type: 3}
+  steel: 3
+  woodSprite: {fileID: 21300002, guid: 2b878268bb5e02e41b61f5e6f9e717d1, type: 3}
+  wood: 0
+  leavesSprite: {fileID: 21300008, guid: 37a351663d744ea4593d912e93f9c43f, type: 3}
+  leaves: 0

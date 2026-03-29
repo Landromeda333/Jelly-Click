@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ec96b4106192ee439c82a7ff12f2456, type: 3}
+  m_Name: CatJelly
+  m_EditorClassIdentifier: 
+  portrait: {fileID: 21300000, guid: 2d5d6782fc427ad498ff00ded71060f4, type: 3}
+  jellyPrefab: {fileID: 6299120050911943004, guid: 5d81eeb2154160745994549ce87c015a, type: 3}
+  jellyNumber: 7
+  characterName: Gato
+  priceForUnlock: 1709
+  priceToBuy: 230
+  life: 100
+  speed: 3
+  attack: 25
+  defense: 5
+  skill: 0
+  helmet: {fileID: 0}
+  armor: {fileID: 0}
+  weapon: {fileID: 0}
+  coins: 0
+  jellysPoints: 0

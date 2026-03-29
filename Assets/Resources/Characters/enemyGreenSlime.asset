@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ec96b4106192ee439c82a7ff12f2456, type: 3}
+  m_Name: enemyGreenSlime
+  m_EditorClassIdentifier: 
+  portrait: {fileID: -9074539206338946419, guid: c80534141f80d28489b1ef92f8ff7d99, type: 3}
+  jellyPrefab: {fileID: 3796131518436040316, guid: 4f4a7f5c365a76c4987883efabe5199f, type: 3}
+  jellyNumber: 0
+  characterName: Slime verde
+  priceForUnlock: 0
+  priceToBuy: 0
+  life: 10
+  speed: 23
+  attack: 15
+  defense: 10
+  skill: 0
+  helmet: {fileID: 0}
+  armor: {fileID: 0}
+  weapon: {fileID: 0}
+  coins: 16
+  jellysPoints: 21

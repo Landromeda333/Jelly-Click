@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ec96b4106192ee439c82a7ff12f2456, type: 3}
+  m_Name: SharkJelly
+  m_EditorClassIdentifier: 
+  portrait: {fileID: 21300000, guid: 96481b76a6fa9c6428e4e4b1522e9378, type: 3}
+  jellyPrefab: {fileID: 269841471196118436, guid: a70d70aa13947d34b86e49165d51d42d, type: 3}
+  jellyNumber: 9
+  characterName: Tiburon
+  priceForUnlock: 3844
+  priceToBuy: 304
+  life: 200
+  speed: 6
+  attack: 35
+  defense: 10
+  skill: 0
+  helmet: {fileID: 0}
+  armor: {fileID: 0}
+  weapon: {fileID: 0}
+  coins: 0
+  jellysPoints: 0
